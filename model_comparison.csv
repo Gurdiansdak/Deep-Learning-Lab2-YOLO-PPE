@@ -1,0 +1,3 @@
+Model,Test images,Detected objects,Average inference time (ms)
+Pretrained YOLO11n,10,30,5.184381300000496
+Fine-tuned YOLO11n,10,126,5.049251700006607
